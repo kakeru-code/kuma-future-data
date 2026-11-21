@@ -1,0 +1,16 @@
+# KUMA FUTURE データ
+
+> 熊本の子どもが、会話アプリ KUMA FUTURE のキャラクター「ミラクマ」に教えた「今の熊本」の記録（2026 年から）。JSON、UTF-8、日本語。利用条件は CC BY 4.0（出典「KUMA FUTURE データ」）。
+
+各記録の `summary` に、その記録の内容が 1 つの日本語の文章で書いてあります。くわしくは `answers` の `question`（質問）と答え（`label`、`text`、`value`）を読んでください。
+一人ひとりの感想や経験の記録なので、少ない記録から広げて考えず、記録にないことは「記録にない」としてください。
+
+## データ
+
+- [index.json](https://kakeru-code.github.io/kuma-future-data/api/v1/index.json): このデータの説明、更新日時、件数、ファイルの一覧
+- [records.json](https://kakeru-code.github.io/kuma-future-data/api/v1/records.json): 全部の記録
+- [food.json](https://kakeru-code.github.io/kuma-future-data/api/v1/food.json): 食べ物の記録だけ
+
+## 説明
+
+- [README](https://kakeru-code.github.io/kuma-future-data/): 項目の意味、値の一覧、集め方のルール、利用条件
