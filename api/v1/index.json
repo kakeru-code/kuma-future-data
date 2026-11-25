@@ -1,0 +1,24 @@
+{
+  "title": "KUMA FUTURE データ",
+  "description": "熊本の子どもが、会話アプリ KUMA FUTURE のキャラクター「ミラクマ」に教えた「今の熊本」の記録。",
+  "language": "ja",
+  "license": "CC BY 4.0（出典「KUMA FUTURE データ」を書けば自由に使える）",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+  "readme": "https://kakeru-code.github.io/kuma-future-data/",
+  "updated_at": "2026-11-25T16:37:41+09:00",
+  "count": 1,
+  "files": [
+    {
+      "name": "records.json",
+      "url": "https://kakeru-code.github.io/kuma-future-data/api/v1/records.json",
+      "description": "全部の記録",
+      "count": 1
+    },
+    {
+      "name": "food.json",
+      "url": "https://kakeru-code.github.io/kuma-future-data/api/v1/food.json",
+      "description": "食べ物の記録だけ",
+      "count": 1
+    }
+  ]
+}
