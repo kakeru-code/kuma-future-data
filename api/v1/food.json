@@ -245,5 +245,77 @@
     },
     "share_permission": "yes",
     "summary": "小学生・熊本市の人が 2026年11月28日に教えた、食べ物「餃子」の記録。「餃子、最後に食べたのはいつごろだ？」→「今月」　「どこで食べたんだ？」→「お店」　「どのあたりのお店だ？」→「熊本市」　「だれと食べたんだ？」→「家族」　「餃子、好きか？」→「大好き」　「いちばんいいところはどこだ？」→「食感」　「どんな味だ？」→「いろんな味」　「何色っぽい食べ物だ？」→「茶色」　「いつ食べることが多いんだ？」→「夏」　「熊本に来た人にすすめるなら、ひとことでなんて言う？」→「すっぱからい味だから、疲れた時に食べるといい」"
+  },
+  {
+    "schema_version": 1,
+    "id": "20261128-180621-9b6e",
+    "created_at": "2026-11-28T18:06:21+09:00",
+    "category": "food",
+    "category_label": "食べ物",
+    "flow_version": "food_v2",
+    "topic": {
+      "value": "みたらし団子",
+      "source": "free_text"
+    },
+    "answers": [
+      {
+        "node_id": "food_last",
+        "role": "connection",
+        "question": "みたらし団子、最後に食べたのはいつごろだ？",
+        "type": "choice",
+        "value": "before",
+        "label": "もっと前"
+      },
+      {
+        "node_id": "food_where",
+        "role": "connection",
+        "question": "どこで食べたんだ？",
+        "type": "choice",
+        "value": "store",
+        "label": "お店"
+      },
+      {
+        "node_id": "food_store",
+        "role": "connection_detail",
+        "question": "どのあたりのお店だ？",
+        "type": "choice",
+        "value": "in_pref",
+        "label": "熊本市の外（県内）"
+      },
+      {
+        "node_id": "food_who",
+        "role": "connection_detail",
+        "question": "だれと食べたんだ？",
+        "type": "choice",
+        "value": "family",
+        "label": "家族"
+      },
+      {
+        "node_id": "food_like",
+        "role": "feeling",
+        "question": "みたらし団子、好きか？",
+        "type": "choice",
+        "value": "love",
+        "label": "大好き"
+      },
+      {
+        "node_id": "food_good",
+        "role": "feeling_reason",
+        "question": "いちばんいいところはどこだ？",
+        "type": "choice",
+        "value": "texture",
+        "label": "食感"
+      }
+    ],
+    "feeling": "love",
+    "feeling_label": "大好き",
+    "respondent": {
+      "age_group": "elementary",
+      "age_group_label": "小学生",
+      "area": "kumamoto_city",
+      "area_label": "熊本市"
+    },
+    "share_permission": "yes",
+    "summary": "小学生・熊本市の人が 2026年11月28日に教えた、食べ物「みたらし団子」の記録。「みたらし団子、最後に食べたのはいつごろだ？」→「もっと前」　「どこで食べたんだ？」→「お店」　「どのあたりのお店だ？」→「熊本市の外（県内）」　「だれと食べたんだ？」→「家族」　「みたらし団子、好きか？」→「大好き」　「いちばんいいところはどこだ？」→「食感」"
   }
 ]
