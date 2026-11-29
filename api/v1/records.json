@@ -381,5 +381,77 @@
     },
     "share_permission": "yes",
     "summary": "小学生・熊本市の人が 2026年11月29日に教えた、食べ物「太平燕」の記録。「太平燕、最後に食べたのはいつごろだ？」→「今月」　「どこで食べたんだ？」→「給食」　「給食には、どれくらい出るんだ？」→「たまに」　「太平燕、好きか？」→「好き」　「いちばんいいところはどこだ？」→「食感」"
+  },
+  {
+    "schema_version": 1,
+    "id": "20261129-202255-3428",
+    "created_at": "2026-11-29T20:22:55+09:00",
+    "category": "food",
+    "category_label": "食べ物",
+    "flow_version": "food_v2",
+    "topic": {
+      "value": "焼きそば",
+      "source": "free_text"
+    },
+    "answers": [
+      {
+        "node_id": "food_last",
+        "role": "connection",
+        "question": "焼きそば、最後に食べたのはいつごろだ？",
+        "type": "choice",
+        "value": "this_week",
+        "label": "今週"
+      },
+      {
+        "node_id": "food_where",
+        "role": "connection",
+        "question": "どこで食べたんだ？",
+        "type": "choice",
+        "value": "home",
+        "label": "家"
+      },
+      {
+        "node_id": "food_home",
+        "role": "connection_detail",
+        "question": "だれが用意してくれたんだ？",
+        "type": "choice",
+        "value": "bought",
+        "label": "買ってきた"
+      },
+      {
+        "node_id": "food_who",
+        "role": "connection_detail",
+        "question": "だれと食べたんだ？",
+        "type": "choice",
+        "value": "family",
+        "label": "家族"
+      },
+      {
+        "node_id": "food_like",
+        "role": "feeling",
+        "question": "焼きそば、好きか？",
+        "type": "choice",
+        "value": "like",
+        "label": "好き"
+      },
+      {
+        "node_id": "food_good",
+        "role": "feeling_reason",
+        "question": "いちばんいいところはどこだ？",
+        "type": "choice",
+        "value": "taste",
+        "label": "味"
+      }
+    ],
+    "feeling": "like",
+    "feeling_label": "好き",
+    "respondent": {
+      "age_group": "elementary",
+      "age_group_label": "小学生",
+      "area": "kumamoto_city",
+      "area_label": "熊本市"
+    },
+    "share_permission": "yes",
+    "summary": "小学生・熊本市の人が 2026年11月29日に教えた、食べ物「焼きそば」の記録。「焼きそば、最後に食べたのはいつごろだ？」→「今週」　「どこで食べたんだ？」→「家」　「だれが用意してくれたんだ？」→「買ってきた」　「だれと食べたんだ？」→「家族」　「焼きそば、好きか？」→「好き」　「いちばんいいところはどこだ？」→「味」"
   }
 ]

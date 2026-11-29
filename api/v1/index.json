@@ -5,20 +5,20 @@
   "license": "CC BY 4.0（出典「KUMA FUTURE データ」を書けば自由に使える）",
   "license_url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
   "readme": "https://kakeru-code.github.io/kuma-future-data/",
-  "updated_at": "2026-11-29T14:14:33+09:00",
-  "count": 5,
+  "updated_at": "2026-11-29T20:33:59+09:00",
+  "count": 6,
   "files": [
     {
       "name": "records.json",
       "url": "https://kakeru-code.github.io/kuma-future-data/api/v1/records.json",
       "description": "全部の記録",
-      "count": 5
+      "count": 6
     },
     {
       "name": "food.json",
       "url": "https://kakeru-code.github.io/kuma-future-data/api/v1/food.json",
       "description": "食べ物の記録だけ",
-      "count": 5
+      "count": 6
     }
   ]
 }
