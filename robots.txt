@@ -1,0 +1,15 @@
+
+# General search engines
+User-agent: *
+Allow: /
+
+# ChatGPT Search
+User-agent: OAI-SearchBot
+Allow: /
+
+# AI model training crawler
+User-agent: GPTBot
+Disallow: /
+
+# Sitemap
+Sitemap: https://kakeru-code.github.io/kuma-future-data/sitemap.xml
