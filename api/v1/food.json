@@ -453,5 +453,697 @@
     },
     "share_permission": "yes",
     "summary": "小学生・熊本市の人が 2026年11月29日に教えた、食べ物「焼きそば」の記録。「焼きそば、最後に食べたのはいつごろだ？」→「今週」　「どこで食べたんだ？」→「家」　「だれが用意してくれたんだ？」→「買ってきた」　「だれと食べたんだ？」→「家族」　「焼きそば、好きか？」→「好き」　「いちばんいいところはどこだ？」→「味」"
+  },
+  {
+    "schema_version": 1,
+    "id": "20261130-164446-3c71",
+    "created_at": "2026-11-30T16:44:46+09:00",
+    "category": "food",
+    "category_label": "食べ物",
+    "flow_version": "food_v2",
+    "topic": {
+      "value": "コッペマグノリア",
+      "source": "free_text"
+    },
+    "answers": [
+      {
+        "node_id": "food_last",
+        "role": "connection",
+        "question": "コッペマグノリア、最後に食べたのはいつごろだ？",
+        "type": "choice",
+        "value": "before",
+        "label": "もっと前"
+      },
+      {
+        "node_id": "food_where",
+        "role": "connection",
+        "question": "どこで食べたんだ？",
+        "type": "choice",
+        "value": "store",
+        "label": "お店"
+      },
+      {
+        "node_id": "food_store",
+        "role": "connection_detail",
+        "question": "どのあたりのお店だ？",
+        "type": "choice",
+        "value": "kumamoto_city",
+        "label": "熊本市"
+      },
+      {
+        "node_id": "food_who",
+        "role": "connection_detail",
+        "question": "だれと食べたんだ？",
+        "type": "choice",
+        "value": "alone",
+        "label": "一人"
+      },
+      {
+        "node_id": "food_like",
+        "role": "feeling",
+        "question": "コッペマグノリア、好きか？",
+        "type": "choice",
+        "value": "like",
+        "label": "好き"
+      },
+      {
+        "node_id": "food_good",
+        "role": "feeling_reason",
+        "question": "いちばんいいところはどこだ？",
+        "type": "choice",
+        "value": "taste",
+        "label": "味"
+      }
+    ],
+    "feeling": "like",
+    "feeling_label": "好き",
+    "respondent": {
+      "age_group": "adult",
+      "age_group_label": "大人",
+      "area": "kumamoto_city",
+      "area_label": "熊本市"
+    },
+    "share_permission": "yes",
+    "summary": "大人・熊本市の人が 2026年11月30日に教えた、食べ物「コッペマグノリア」の記録。「コッペマグノリア、最後に食べたのはいつごろだ？」→「もっと前」　「どこで食べたんだ？」→「お店」　「どのあたりのお店だ？」→「熊本市」　「だれと食べたんだ？」→「一人」　「コッペマグノリア、好きか？」→「好き」　「いちばんいいところはどこだ？」→「味」"
+  },
+  {
+    "schema_version": 1,
+    "id": "20261130-193047-a263",
+    "created_at": "2026-11-30T19:30:47+09:00",
+    "category": "food",
+    "category_label": "食べ物",
+    "flow_version": "food_v2",
+    "topic": {
+      "value": "こっぱ餅",
+      "source": "free_text"
+    },
+    "answers": [
+      {
+        "node_id": "food_last",
+        "role": "connection",
+        "question": "こっぱ餅、最後に食べたのはいつごろだ？",
+        "type": "choice",
+        "value": "before",
+        "label": "もっと前"
+      },
+      {
+        "node_id": "food_where",
+        "role": "connection",
+        "question": "どこで食べたんだ？",
+        "type": "choice",
+        "value": "home",
+        "label": "家"
+      },
+      {
+        "node_id": "food_home",
+        "role": "connection_detail",
+        "question": "だれが用意してくれたんだ？",
+        "type": "choice",
+        "value": "bought",
+        "label": "買ってきた"
+      },
+      {
+        "node_id": "food_who",
+        "role": "connection_detail",
+        "question": "だれと食べたんだ？",
+        "type": "choice",
+        "value": "family",
+        "label": "家族"
+      },
+      {
+        "node_id": "food_like",
+        "role": "feeling",
+        "question": "こっぱ餅、好きか？",
+        "type": "choice",
+        "value": "love",
+        "label": "大好き"
+      },
+      {
+        "node_id": "food_good",
+        "role": "feeling_reason",
+        "question": "いちばんいいところはどこだ？",
+        "type": "choice",
+        "value": "taste",
+        "label": "味"
+      },
+      {
+        "node_id": "food_texture",
+        "role": "deep_dive",
+        "question": "かんだ感じはどうだ？",
+        "type": "choice",
+        "value": "chewy",
+        "label": "もちもち"
+      },
+      {
+        "node_id": "food_ingredient",
+        "role": "deep_dive",
+        "question": "入っているもので、知っているものを1つ教えてくれ！",
+        "type": "free_text",
+        "value": "さつまいも"
+      },
+      {
+        "node_id": "food_compare",
+        "role": "deep_dive",
+        "question": "小さいころとくらべて、食べることは増えたか？",
+        "type": "choice",
+        "value": "less",
+        "label": "へった"
+      },
+      {
+        "node_id": "food_known",
+        "role": "deep_dive",
+        "question": "熊本の外の人も、知ってると思うか？",
+        "type": "choice",
+        "value": "unknown",
+        "label": "知らないと思う"
+      }
+    ],
+    "feeling": "love",
+    "feeling_label": "大好き",
+    "respondent": {
+      "age_group": "adult",
+      "age_group_label": "大人",
+      "area": "kumamoto_city",
+      "area_label": "熊本市"
+    },
+    "share_permission": "yes",
+    "summary": "大人・熊本市の人が 2026年11月30日に教えた、食べ物「こっぱ餅」の記録。「こっぱ餅、最後に食べたのはいつごろだ？」→「もっと前」　「どこで食べたんだ？」→「家」　「だれが用意してくれたんだ？」→「買ってきた」　「だれと食べたんだ？」→「家族」　「こっぱ餅、好きか？」→「大好き」　「いちばんいいところはどこだ？」→「味」　「かんだ感じはどうだ？」→「もちもち」　「入っているもので、知っているものを1つ教えてくれ！」→「さつまいも」　「小さいころとくらべて、食べることは増えたか？」→「へった」　「熊本の外の人も、知ってると思うか？」→「知らないと思う」"
+  },
+  {
+    "schema_version": 1,
+    "id": "20261203-154221-1cc9",
+    "created_at": "2026-12-03T15:42:21+09:00",
+    "category": "food",
+    "category_label": "食べ物",
+    "flow_version": "food_v2",
+    "topic": {
+      "value": "太平燕",
+      "source": "free_text"
+    },
+    "answers": [
+      {
+        "node_id": "food_last",
+        "role": "connection",
+        "question": "太平燕、最後に食べたのはいつごろだ？",
+        "type": "choice",
+        "value": "this_week",
+        "label": "今週"
+      },
+      {
+        "node_id": "food_where",
+        "role": "connection",
+        "question": "どこで食べたんだ？",
+        "type": "choice",
+        "value": "home",
+        "label": "家"
+      },
+      {
+        "node_id": "food_home",
+        "role": "connection_detail",
+        "question": "だれが用意してくれたんだ？",
+        "type": "choice",
+        "value": "bought",
+        "label": "買ってきた"
+      },
+      {
+        "node_id": "food_who",
+        "role": "connection_detail",
+        "question": "だれと食べたんだ？",
+        "type": "choice",
+        "value": "family",
+        "label": "家族"
+      },
+      {
+        "node_id": "food_like",
+        "role": "feeling",
+        "question": "太平燕、好きか？",
+        "type": "choice",
+        "value": "love",
+        "label": "大好き"
+      },
+      {
+        "node_id": "food_good",
+        "role": "feeling_reason",
+        "question": "いちばんいいところはどこだ？",
+        "type": "choice",
+        "value": "taste",
+        "label": "味"
+      },
+      {
+        "node_id": "food_taste",
+        "role": "deep_dive",
+        "question": "どんな味だ？",
+        "type": "choice",
+        "value": "mixed",
+        "label": "いろんな味"
+      },
+      {
+        "node_id": "food_compare",
+        "role": "deep_dive",
+        "question": "小さいころとくらべて、食べることは増えたか？",
+        "type": "choice",
+        "value": "more",
+        "label": "増えた"
+      }
+    ],
+    "feeling": "love",
+    "feeling_label": "大好き",
+    "respondent": {
+      "age_group": "elementary",
+      "age_group_label": "小学生",
+      "area": "kumamoto_city",
+      "area_label": "熊本市"
+    },
+    "share_permission": "yes",
+    "summary": "小学生・熊本市の人が 2026年12月3日に教えた、食べ物「太平燕」の記録。「太平燕、最後に食べたのはいつごろだ？」→「今週」　「どこで食べたんだ？」→「家」　「だれが用意してくれたんだ？」→「買ってきた」　「だれと食べたんだ？」→「家族」　「太平燕、好きか？」→「大好き」　「いちばんいいところはどこだ？」→「味」　「どんな味だ？」→「いろんな味」　「小さいころとくらべて、食べることは増えたか？」→「増えた」"
+  },
+  {
+    "schema_version": 1,
+    "id": "20261205-112608-e8d0",
+    "created_at": "2026-12-05T11:26:08+09:00",
+    "category": "food",
+    "category_label": "食べ物",
+    "flow_version": "food_v2",
+    "topic": {
+      "value": "塩パン",
+      "source": "free_text"
+    },
+    "answers": [
+      {
+        "node_id": "food_last",
+        "role": "connection",
+        "question": "塩パン、最後に食べたのはいつごろだ？",
+        "type": "choice",
+        "value": "this_week",
+        "label": "今週"
+      },
+      {
+        "node_id": "food_where",
+        "role": "connection",
+        "question": "どこで食べたんだ？",
+        "type": "choice",
+        "value": "home",
+        "label": "家"
+      },
+      {
+        "node_id": "food_home",
+        "role": "connection_detail",
+        "question": "だれが用意してくれたんだ？",
+        "type": "choice",
+        "value": "bought",
+        "label": "買ってきた"
+      },
+      {
+        "node_id": "food_who",
+        "role": "connection_detail",
+        "question": "だれと食べたんだ？",
+        "type": "choice",
+        "value": "family",
+        "label": "家族"
+      },
+      {
+        "node_id": "food_like",
+        "role": "feeling",
+        "question": "塩パン、好きか？",
+        "type": "choice",
+        "value": "love",
+        "label": "大好き"
+      },
+      {
+        "node_id": "food_good",
+        "role": "feeling_reason",
+        "question": "いちばんいいところはどこだ？",
+        "type": "choice",
+        "value": "taste",
+        "label": "味"
+      },
+      {
+        "node_id": "food_taste",
+        "role": "deep_dive",
+        "question": "どんな味だ？",
+        "type": "choice",
+        "value": "sweet",
+        "label": "あまい"
+      },
+      {
+        "node_id": "food_color",
+        "role": "deep_dive",
+        "question": "何色っぽい食べ物だ？",
+        "type": "choice",
+        "value": "brown",
+        "label": "茶色"
+      },
+      {
+        "node_id": "food_compare",
+        "role": "deep_dive",
+        "question": "小さいころとくらべて、食べることは増えたか？",
+        "type": "choice",
+        "value": "more",
+        "label": "増えた"
+      },
+      {
+        "node_id": "food_known",
+        "role": "deep_dive",
+        "question": "熊本の外の人も、知ってると思うか？",
+        "type": "choice",
+        "value": "known",
+        "label": "知ってると思う"
+      }
+    ],
+    "feeling": "love",
+    "feeling_label": "大好き",
+    "respondent": {
+      "age_group": "elementary",
+      "age_group_label": "小学生",
+      "area": "kumamoto_city",
+      "area_label": "熊本市"
+    },
+    "share_permission": "yes",
+    "summary": "小学生・熊本市の人が 2026年12月5日に教えた、食べ物「塩パン」の記録。「塩パン、最後に食べたのはいつごろだ？」→「今週」　「どこで食べたんだ？」→「家」　「だれが用意してくれたんだ？」→「買ってきた」　「だれと食べたんだ？」→「家族」　「塩パン、好きか？」→「大好き」　「いちばんいいところはどこだ？」→「味」　「どんな味だ？」→「あまい」　「何色っぽい食べ物だ？」→「茶色」　「小さいころとくらべて、食べることは増えたか？」→「増えた」　「熊本の外の人も、知ってると思うか？」→「知ってると思う」"
+  },
+  {
+    "schema_version": 1,
+    "id": "20261205-122929-693c",
+    "created_at": "2026-12-05T12:29:29+09:00",
+    "category": "food",
+    "category_label": "食べ物",
+    "flow_version": "food_v2",
+    "topic": {
+      "value": "だご汁",
+      "source": "free_text"
+    },
+    "answers": [
+      {
+        "node_id": "food_last",
+        "role": "connection",
+        "question": "だご汁、最後に食べたのはいつごろだ？",
+        "type": "choice",
+        "value": "this_week",
+        "label": "今週"
+      },
+      {
+        "node_id": "food_where",
+        "role": "connection",
+        "question": "どこで食べたんだ？",
+        "type": "choice",
+        "value": "school_lunch",
+        "label": "給食"
+      },
+      {
+        "node_id": "food_lunch",
+        "role": "connection_detail",
+        "question": "給食には、どれくらい出るんだ？",
+        "type": "choice",
+        "value": "rarely",
+        "label": "たまに"
+      }
+    ],
+    "feeling": null,
+    "feeling_label": null,
+    "respondent": {
+      "age_group": "elementary",
+      "age_group_label": "小学生",
+      "area": "kumamoto_city",
+      "area_label": "熊本市"
+    },
+    "share_permission": "yes",
+    "summary": "小学生・熊本市の人が 2026年12月5日に教えた、食べ物「だご汁」の記録。「だご汁、最後に食べたのはいつごろだ？」→「今週」　「どこで食べたんだ？」→「給食」　「給食には、どれくらい出るんだ？」→「たまに」"
+  },
+  {
+    "schema_version": 1,
+    "id": "20261205-123112-b0ea",
+    "created_at": "2026-12-05T12:31:12+09:00",
+    "category": "food",
+    "category_label": "食べ物",
+    "flow_version": "food_v2",
+    "topic": {
+      "value": "かきたま汁",
+      "source": "free_text"
+    },
+    "answers": [
+      {
+        "node_id": "food_last",
+        "role": "connection",
+        "question": "かきたま汁、最後に食べたのはいつごろだ？",
+        "type": "choice",
+        "value": "this_week",
+        "label": "今週"
+      },
+      {
+        "node_id": "food_where",
+        "role": "connection",
+        "question": "どこで食べたんだ？",
+        "type": "choice",
+        "value": "school_lunch",
+        "label": "給食"
+      },
+      {
+        "node_id": "food_lunch",
+        "role": "connection_detail",
+        "question": "給食には、どれくらい出るんだ？",
+        "type": "choice",
+        "value": "often",
+        "label": "よく出る"
+      },
+      {
+        "node_id": "food_comment",
+        "role": "comment",
+        "question": "最後に、かきたま汁について、一言自由にメモしてくれ！",
+        "type": "free_text",
+        "value": "あったかくて、冬におすすめ！"
+      }
+    ],
+    "feeling": null,
+    "feeling_label": null,
+    "respondent": {
+      "age_group": "elementary",
+      "age_group_label": "小学生",
+      "area": "kumamoto_city",
+      "area_label": "熊本市"
+    },
+    "share_permission": "yes",
+    "summary": "小学生・熊本市の人が 2026年12月5日に教えた、食べ物「かきたま汁」の記録。「かきたま汁、最後に食べたのはいつごろだ？」→「今週」　「どこで食べたんだ？」→「給食」　「給食には、どれくらい出るんだ？」→「よく出る」　「最後に、かきたま汁について、一言自由にメモしてくれ！」→「あったかくて、冬におすすめ！」"
+  },
+  {
+    "schema_version": 1,
+    "id": "20261205-223730-3388",
+    "created_at": "2026-12-05T22:37:30+09:00",
+    "category": "food",
+    "category_label": "食べ物",
+    "flow_version": "food_v2",
+    "topic": {
+      "value": "じじや",
+      "source": "free_text"
+    },
+    "answers": [
+      {
+        "node_id": "food_last",
+        "role": "connection",
+        "question": "じじや、最後に食べたのはいつごろだ？",
+        "type": "choice",
+        "value": "this_week",
+        "label": "今週"
+      },
+      {
+        "node_id": "food_where",
+        "role": "connection",
+        "question": "どこで食べたんだ？",
+        "type": "choice",
+        "value": "store",
+        "label": "お店"
+      },
+      {
+        "node_id": "food_store",
+        "role": "connection_detail",
+        "question": "どのあたりのお店だ？",
+        "type": "choice",
+        "value": "kumamoto_city",
+        "label": "熊本市"
+      },
+      {
+        "node_id": "food_who",
+        "role": "connection_detail",
+        "question": "だれと食べたんだ？",
+        "type": "choice",
+        "value": "alone",
+        "label": "一人"
+      }
+    ],
+    "feeling": null,
+    "feeling_label": null,
+    "respondent": {
+      "age_group": "adult",
+      "age_group_label": "大人",
+      "area": "kumamoto_city",
+      "area_label": "熊本市"
+    },
+    "share_permission": "yes",
+    "summary": "大人・熊本市の人が 2026年12月5日に教えた、食べ物「じじや」の記録。「じじや、最後に食べたのはいつごろだ？」→「今週」　「どこで食べたんだ？」→「お店」　「どのあたりのお店だ？」→「熊本市」　「だれと食べたんだ？」→「一人」"
+  },
+  {
+    "schema_version": 1,
+    "id": "20261205-223847-a571",
+    "created_at": "2026-12-05T22:38:47+09:00",
+    "category": "food",
+    "category_label": "食べ物",
+    "flow_version": "food_v2",
+    "topic": {
+      "value": "いきなり団子",
+      "source": "free_text"
+    },
+    "answers": [
+      {
+        "node_id": "food_last",
+        "role": "connection",
+        "question": "いきなり団子、最後に食べたのはいつごろだ？",
+        "type": "choice",
+        "value": "before",
+        "label": "もっと前"
+      },
+      {
+        "node_id": "food_where",
+        "role": "connection",
+        "question": "どこで食べたんだ？",
+        "type": "choice",
+        "value": "home",
+        "label": "家"
+      },
+      {
+        "node_id": "food_home",
+        "role": "connection_detail",
+        "question": "だれが用意してくれたんだ？",
+        "type": "choice",
+        "value": "bought",
+        "label": "買ってきた"
+      },
+      {
+        "node_id": "food_who",
+        "role": "connection_detail",
+        "question": "だれと食べたんだ？",
+        "type": "choice",
+        "value": "alone",
+        "label": "一人"
+      },
+      {
+        "node_id": "food_comment",
+        "role": "comment",
+        "question": "最後に、いきなり団子について、一言自由にメモしてくれ！",
+        "type": "free_text",
+        "value": "○○というお店が美味しい！"
+      }
+    ],
+    "feeling": null,
+    "feeling_label": null,
+    "respondent": {
+      "age_group": "adult",
+      "age_group_label": "大人",
+      "area": "kumamoto_city",
+      "area_label": "熊本市"
+    },
+    "share_permission": "yes",
+    "summary": "大人・熊本市の人が 2026年12月5日に教えた、食べ物「いきなり団子」の記録。「いきなり団子、最後に食べたのはいつごろだ？」→「もっと前」　「どこで食べたんだ？」→「家」　「だれが用意してくれたんだ？」→「買ってきた」　「だれと食べたんだ？」→「一人」　「最後に、いきなり団子について、一言自由にメモしてくれ！」→「○○というお店が美味しい！」"
+  },
+  {
+    "schema_version": 1,
+    "id": "20261205-224054-ce25",
+    "created_at": "2026-12-05T22:40:54+09:00",
+    "category": "food",
+    "category_label": "食べ物",
+    "flow_version": "food_v2",
+    "topic": {
+      "value": "わかめご飯",
+      "source": "free_text"
+    },
+    "answers": [
+      {
+        "node_id": "food_last",
+        "role": "connection",
+        "question": "わかめご飯、最後に食べたのはいつごろだ？",
+        "type": "choice",
+        "value": "this_month",
+        "label": "今月"
+      },
+      {
+        "node_id": "food_where",
+        "role": "connection",
+        "question": "どこで食べたんだ？",
+        "type": "choice",
+        "value": "school_lunch",
+        "label": "給食"
+      },
+      {
+        "node_id": "food_lunch",
+        "role": "connection_detail",
+        "question": "給食には、どれくらい出るんだ？",
+        "type": "choice",
+        "value": "often",
+        "label": "よく出る"
+      },
+      {
+        "node_id": "food_like",
+        "role": "feeling",
+        "question": "わかめご飯、好きか？",
+        "type": "choice",
+        "value": "love",
+        "label": "大好き"
+      },
+      {
+        "node_id": "food_good",
+        "role": "feeling_reason",
+        "question": "いちばんいいところはどこだ？",
+        "type": "choice",
+        "value": "taste",
+        "label": "味"
+      },
+      {
+        "node_id": "food_texture",
+        "role": "deep_dive",
+        "question": "かんだ感じはどうだ？",
+        "type": "choice",
+        "value": "chewy",
+        "label": "もちもち"
+      },
+      {
+        "node_id": "food_color",
+        "role": "deep_dive",
+        "question": "何色っぽい食べ物だ？",
+        "type": "choice",
+        "value": "green",
+        "label": "緑"
+      },
+      {
+        "node_id": "food_often",
+        "role": "deep_dive",
+        "question": "いつ食べることが多いんだ？",
+        "type": "choice",
+        "value": "lunch_day",
+        "label": "給食の日"
+      },
+      {
+        "node_id": "food_known",
+        "role": "deep_dive",
+        "question": "熊本の外の人も、知ってると思うか？",
+        "type": "choice",
+        "value": "known",
+        "label": "知ってると思う"
+      },
+      {
+        "node_id": "food_comment",
+        "role": "comment",
+        "question": "最後に、わかめご飯について、一言自由にメモしてくれ！",
+        "type": "free_text",
+        "value": "給食で1番好きなメニュー 毎日食べたい！"
+      }
+    ],
+    "feeling": "love",
+    "feeling_label": "大好き",
+    "respondent": {
+      "age_group": "adult",
+      "age_group_label": "大人",
+      "area": "kumamoto_city",
+      "area_label": "熊本市"
+    },
+    "share_permission": "yes",
+    "summary": "大人・熊本市の人が 2026年12月5日に教えた、食べ物「わかめご飯」の記録。「わかめご飯、最後に食べたのはいつごろだ？」→「今月」　「どこで食べたんだ？」→「給食」　「給食には、どれくらい出るんだ？」→「よく出る」　「わかめご飯、好きか？」→「大好き」　「いちばんいいところはどこだ？」→「味」　「かんだ感じはどうだ？」→「もちもち」　「何色っぽい食べ物だ？」→「緑」　「いつ食べることが多いんだ？」→「給食の日」　「熊本の外の人も、知ってると思うか？」→「知ってると思う」　「最後に、わかめご飯について、一言自由にメモしてくれ！」→「給食で1番好きなメニュー 毎日食べたい！」"
   }
 ]
