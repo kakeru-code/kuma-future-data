@@ -1145,5 +1145,124 @@
     },
     "share_permission": "yes",
     "summary": "大人・熊本市の人が 2026年12月5日に教えた、食べ物「わかめご飯」の記録。「わかめご飯、最後に食べたのはいつごろだ？」→「今月」　「どこで食べたんだ？」→「給食」　「給食には、どれくらい出るんだ？」→「よく出る」　「わかめご飯、好きか？」→「大好き」　「いちばんいいところはどこだ？」→「味」　「かんだ感じはどうだ？」→「もちもち」　「何色っぽい食べ物だ？」→「緑」　「いつ食べることが多いんだ？」→「給食の日」　「熊本の外の人も、知ってると思うか？」→「知ってると思う」　「最後に、わかめご飯について、一言自由にメモしてくれ！」→「給食で1番好きなメニュー 毎日食べたい！」"
+  },
+  {
+    "schema_version": 1,
+    "id": "20261212-111134-41e0",
+    "created_at": "2026-12-12T11:11:34+09:00",
+    "category": "food",
+    "category_label": "食べ物",
+    "flow_version": "food_v2",
+    "topic": {
+      "value": "マフィン",
+      "source": "free_text"
+    },
+    "answers": [
+      {
+        "node_id": "food_last",
+        "role": "connection",
+        "question": "マフィン、最後に食べたのはいつごろだ？",
+        "type": "choice",
+        "value": "before",
+        "label": "もっと前"
+      },
+      {
+        "node_id": "food_where",
+        "role": "connection",
+        "question": "どこで食べたんだ？",
+        "type": "choice",
+        "value": "home",
+        "label": "家"
+      },
+      {
+        "node_id": "food_home",
+        "role": "connection_detail",
+        "question": "だれが用意してくれたんだ？",
+        "type": "choice",
+        "value": "family_made",
+        "label": "家の人が作った"
+      },
+      {
+        "node_id": "food_who",
+        "role": "connection_detail",
+        "question": "だれと食べたんだ？",
+        "type": "choice",
+        "value": "family",
+        "label": "家族"
+      }
+    ],
+    "feeling": null,
+    "feeling_label": null,
+    "respondent": {
+      "age_group": "elementary",
+      "age_group_label": "小学生",
+      "area": "kumamoto_city",
+      "area_label": "熊本市"
+    },
+    "share_permission": "yes",
+    "summary": "小学生・熊本市の人が 2026年12月12日に教えた、食べ物「マフィン」の記録。「マフィン、最後に食べたのはいつごろだ？」→「もっと前」　「どこで食べたんだ？」→「家」　「だれが用意してくれたんだ？」→「家の人が作った」　「だれと食べたんだ？」→「家族」"
+  },
+  {
+    "schema_version": 1,
+    "id": "20261212-111354-0465",
+    "created_at": "2026-12-12T11:13:54+09:00",
+    "category": "food",
+    "category_label": "食べ物",
+    "flow_version": "food_v2",
+    "topic": {
+      "value": "海鮮丼",
+      "source": "free_text"
+    },
+    "answers": [
+      {
+        "node_id": "food_last",
+        "role": "connection",
+        "question": "海鮮丼、最後に食べたのはいつごろだ？",
+        "type": "choice",
+        "value": "this_week",
+        "label": "今週"
+      },
+      {
+        "node_id": "food_where",
+        "role": "connection",
+        "question": "どこで食べたんだ？",
+        "type": "choice",
+        "value": "home",
+        "label": "家"
+      },
+      {
+        "node_id": "food_home",
+        "role": "connection_detail",
+        "question": "だれが用意してくれたんだ？",
+        "type": "choice",
+        "value": "bought",
+        "label": "買ってきた"
+      },
+      {
+        "node_id": "food_who",
+        "role": "connection_detail",
+        "question": "だれと食べたんだ？",
+        "type": "choice",
+        "value": "family",
+        "label": "家族"
+      },
+      {
+        "node_id": "food_comment",
+        "role": "comment",
+        "question": "最後に、海鮮丼について、一言自由にメモしてくれ！",
+        "type": "free_text",
+        "value": "さっぱりしてて、醤油とよく合う！"
+      }
+    ],
+    "feeling": null,
+    "feeling_label": null,
+    "respondent": {
+      "age_group": "elementary",
+      "age_group_label": "小学生",
+      "area": "kumamoto_city",
+      "area_label": "熊本市"
+    },
+    "share_permission": "yes",
+    "summary": "小学生・熊本市の人が 2026年12月12日に教えた、食べ物「海鮮丼」の記録。「海鮮丼、最後に食べたのはいつごろだ？」→「今週」　「どこで食べたんだ？」→「家」　「だれが用意してくれたんだ？」→「買ってきた」　「だれと食べたんだ？」→「家族」　「最後に、海鮮丼について、一言自由にメモしてくれ！」→「さっぱりしてて、醤油とよく合う！」"
   }
 ]
