@@ -1264,5 +1264,178 @@
     },
     "share_permission": "yes",
     "summary": "小学生・熊本市の人が 2026年12月12日に教えた、食べ物「海鮮丼」の記録。「海鮮丼、最後に食べたのはいつごろだ？」→「今週」　「どこで食べたんだ？」→「家」　「だれが用意してくれたんだ？」→「買ってきた」　「だれと食べたんだ？」→「家族」　「最後に、海鮮丼について、一言自由にメモしてくれ！」→「さっぱりしてて、醤油とよく合う！」"
+  },
+  {
+    "schema_version": 1,
+    "id": "20261212-121849-8859",
+    "created_at": "2026-12-12T12:18:49+09:00",
+    "category": "culture",
+    "category_label": "文化",
+    "flow_version": "culture_v1",
+    "topic": {
+      "value": "ラムネッチン",
+      "source": "free_text"
+    },
+    "answers": [
+      {
+        "node_id": "culture_kind",
+        "role": "connection",
+        "question": "ラムネッチンは、どんな種類の文化だ？",
+        "type": "choice",
+        "value": "play",
+        "label": "遊び・スポーツ"
+      },
+      {
+        "node_id": "culture_how",
+        "role": "connection",
+        "question": "ラムネッチンのこと、どうやって知ったんだ？",
+        "type": "choice",
+        "value": "school",
+        "label": "学校で"
+      },
+      {
+        "node_id": "culture_last",
+        "role": "connection_detail",
+        "question": "最後にラムネッチンにふれたのは、いつごろだ？",
+        "type": "choice",
+        "value": "this_year",
+        "label": "今年"
+      },
+      {
+        "node_id": "culture_like",
+        "role": "feeling",
+        "question": "ラムネッチン、好きか？",
+        "type": "choice",
+        "value": "like",
+        "label": "好き"
+      },
+      {
+        "node_id": "culture_good",
+        "role": "feeling_reason",
+        "question": "いちばんいいところはどこだ？",
+        "type": "choice",
+        "value": "fun",
+        "label": "楽しい"
+      },
+      {
+        "node_id": "culture_comment",
+        "role": "comment",
+        "question": "最後に、ラムネッチンについて、一言自由にメモしてくれ！",
+        "type": "free_text",
+        "value": "目玉落としが楽しい"
+      }
+    ],
+    "feeling": "like",
+    "feeling_label": "好き",
+    "respondent": {
+      "age_group": "elementary",
+      "age_group_label": "小学生",
+      "area": "kumamoto_city",
+      "area_label": "熊本市"
+    },
+    "share_permission": "yes",
+    "summary": "小学生・熊本市の人が 2026年12月12日に教えた、文化「ラムネッチン」の記録。「ラムネッチンは、どんな種類の文化だ？」→「遊び・スポーツ」　「ラムネッチンのこと、どうやって知ったんだ？」→「学校で」　「最後にラムネッチンにふれたのは、いつごろだ？」→「今年」　「ラムネッチン、好きか？」→「好き」　「いちばんいいところはどこだ？」→「楽しい」　「最後に、ラムネッチンについて、一言自由にメモしてくれ！」→「目玉落としが楽しい」"
+  },
+  {
+    "schema_version": 1,
+    "id": "20261212-124136-fca4",
+    "created_at": "2026-12-12T12:41:36+09:00",
+    "category": "place",
+    "category_label": "観光・場所",
+    "flow_version": "place_v1",
+    "topic": {
+      "value": "万田坑",
+      "source": "free_text"
+    },
+    "answers": [
+      {
+        "node_id": "place_kind",
+        "role": "connection",
+        "question": "万田坑は、どんな場所だ？",
+        "type": "choice",
+        "value": "sightseeing",
+        "label": "観光地・名所"
+      },
+      {
+        "node_id": "place_last",
+        "role": "connection",
+        "question": "最後に万田坑に行ったのは、いつごろだ？",
+        "type": "choice",
+        "value": "before",
+        "label": "もっと前"
+      },
+      {
+        "node_id": "place_who",
+        "role": "connection_detail",
+        "question": "だれと行ったんだ？",
+        "type": "choice",
+        "value": "family",
+        "label": "家族"
+      },
+      {
+        "node_id": "place_do",
+        "role": "connection_detail",
+        "question": "万田坑で、何をしたんだ？",
+        "type": "choice",
+        "value": "sightseeing",
+        "label": "見学・観光"
+      },
+      {
+        "node_id": "place_like",
+        "role": "feeling",
+        "question": "万田坑、好きか？",
+        "type": "choice",
+        "value": "like",
+        "label": "好き"
+      },
+      {
+        "node_id": "place_good",
+        "role": "feeling_reason",
+        "question": "いちばんいいところはどこだ？",
+        "type": "choice",
+        "value": "calm",
+        "label": "落ち着く"
+      },
+      {
+        "node_id": "place_season",
+        "role": "deep_dive",
+        "question": "万田坑は、いつ行くのがおすすめだ？",
+        "type": "choice",
+        "value": "autumn",
+        "label": "秋"
+      },
+      {
+        "node_id": "place_change",
+        "role": "deep_dive",
+        "question": "万田坑、前とくらべて変わったと思うか？",
+        "type": "choice",
+        "value": "same",
+        "label": "変わらない"
+      },
+      {
+        "node_id": "place_recommend",
+        "role": "deep_dive",
+        "question": "はじめて熊本に来た人に万田坑をすすめるなら、ひとことでなんて言う？",
+        "type": "free_text",
+        "value": "建物の中にある歯車とかがかっこいい"
+      },
+      {
+        "node_id": "place_comment",
+        "role": "comment",
+        "question": "最後に、万田坑について、一言自由にメモしてくれ！",
+        "type": "free_text",
+        "value": "昔の雰囲気が感じられるいい場所"
+      }
+    ],
+    "feeling": "like",
+    "feeling_label": "好き",
+    "respondent": {
+      "age_group": "elementary",
+      "age_group_label": "小学生",
+      "area": "kumamoto_city",
+      "area_label": "熊本市"
+    },
+    "share_permission": "yes",
+    "summary": "小学生・熊本市の人が 2026年12月12日に教えた、観光・場所「万田坑」の記録。「万田坑は、どんな場所だ？」→「観光地・名所」　「最後に万田坑に行ったのは、いつごろだ？」→「もっと前」　「だれと行ったんだ？」→「家族」　「万田坑で、何をしたんだ？」→「見学・観光」　「万田坑、好きか？」→「好き」　「いちばんいいところはどこだ？」→「落ち着く」　「万田坑は、いつ行くのがおすすめだ？」→「秋」　「万田坑、前とくらべて変わったと思うか？」→「変わらない」　「はじめて熊本に来た人に万田坑をすすめるなら、ひとことでなんて言う？」→「建物の中にある歯車とかがかっこいい」　「最後に、万田坑について、一言自由にメモしてくれ！」→「昔の雰囲気が感じられるいい場所」"
   }
 ]

@@ -1,0 +1,73 @@
+[
+  {
+    "schema_version": 1,
+    "id": "20261212-121849-8859",
+    "created_at": "2026-12-12T12:18:49+09:00",
+    "category": "culture",
+    "category_label": "文化",
+    "flow_version": "culture_v1",
+    "topic": {
+      "value": "ラムネッチン",
+      "source": "free_text"
+    },
+    "answers": [
+      {
+        "node_id": "culture_kind",
+        "role": "connection",
+        "question": "ラムネッチンは、どんな種類の文化だ？",
+        "type": "choice",
+        "value": "play",
+        "label": "遊び・スポーツ"
+      },
+      {
+        "node_id": "culture_how",
+        "role": "connection",
+        "question": "ラムネッチンのこと、どうやって知ったんだ？",
+        "type": "choice",
+        "value": "school",
+        "label": "学校で"
+      },
+      {
+        "node_id": "culture_last",
+        "role": "connection_detail",
+        "question": "最後にラムネッチンにふれたのは、いつごろだ？",
+        "type": "choice",
+        "value": "this_year",
+        "label": "今年"
+      },
+      {
+        "node_id": "culture_like",
+        "role": "feeling",
+        "question": "ラムネッチン、好きか？",
+        "type": "choice",
+        "value": "like",
+        "label": "好き"
+      },
+      {
+        "node_id": "culture_good",
+        "role": "feeling_reason",
+        "question": "いちばんいいところはどこだ？",
+        "type": "choice",
+        "value": "fun",
+        "label": "楽しい"
+      },
+      {
+        "node_id": "culture_comment",
+        "role": "comment",
+        "question": "最後に、ラムネッチンについて、一言自由にメモしてくれ！",
+        "type": "free_text",
+        "value": "目玉落としが楽しい"
+      }
+    ],
+    "feeling": "like",
+    "feeling_label": "好き",
+    "respondent": {
+      "age_group": "elementary",
+      "age_group_label": "小学生",
+      "area": "kumamoto_city",
+      "area_label": "熊本市"
+    },
+    "share_permission": "yes",
+    "summary": "小学生・熊本市の人が 2026年12月12日に教えた、文化「ラムネッチン」の記録。「ラムネッチンは、どんな種類の文化だ？」→「遊び・スポーツ」　「ラムネッチンのこと、どうやって知ったんだ？」→「学校で」　「最後にラムネッチンにふれたのは、いつごろだ？」→「今年」　「ラムネッチン、好きか？」→「好き」　「いちばんいいところはどこだ？」→「楽しい」　「最後に、ラムネッチンについて、一言自由にメモしてくれ！」→「目玉落としが楽しい」"
+  }
+]
