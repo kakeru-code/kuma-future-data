@@ -1437,5 +1437,53 @@
     },
     "share_permission": "yes",
     "summary": "小学生・熊本市の人が 2026年12月12日に教えた、観光・場所「万田坑」の記録。「万田坑は、どんな場所だ？」→「観光地・名所」　「最後に万田坑に行ったのは、いつごろだ？」→「もっと前」　「だれと行ったんだ？」→「家族」　「万田坑で、何をしたんだ？」→「見学・観光」　「万田坑、好きか？」→「好き」　「いちばんいいところはどこだ？」→「落ち着く」　「万田坑は、いつ行くのがおすすめだ？」→「秋」　「万田坑、前とくらべて変わったと思うか？」→「変わらない」　「はじめて熊本に来た人に万田坑をすすめるなら、ひとことでなんて言う？」→「建物の中にある歯車とかがかっこいい」　「最後に、万田坑について、一言自由にメモしてくれ！」→「昔の雰囲気が感じられるいい場所」"
+  },
+  {
+    "schema_version": 1,
+    "id": "20261214-083322-c1aa",
+    "created_at": "2026-12-14T08:33:22+09:00",
+    "category": "culture",
+    "category_label": "文化",
+    "flow_version": "culture_v1",
+    "topic": {
+      "value": "ばってん",
+      "source": "free_text"
+    },
+    "answers": [
+      {
+        "node_id": "culture_kind",
+        "role": "connection",
+        "question": "ばってんは、どんな種類の文化だ？",
+        "type": "choice",
+        "value": "words",
+        "label": "言葉・方言"
+      },
+      {
+        "node_id": "culture_how",
+        "role": "connection",
+        "question": "ばってんのこと、どうやって知ったんだ？",
+        "type": "choice",
+        "value": "school",
+        "label": "学校で"
+      },
+      {
+        "node_id": "culture_last",
+        "role": "connection_detail",
+        "question": "最後にばってんにふれたのは、いつごろだ？",
+        "type": "choice",
+        "value": "this_month",
+        "label": "今月"
+      }
+    ],
+    "feeling": null,
+    "feeling_label": null,
+    "respondent": {
+      "age_group": "elementary",
+      "age_group_label": "小学生",
+      "area": "kumamoto_city",
+      "area_label": "熊本市"
+    },
+    "share_permission": "yes",
+    "summary": "小学生・熊本市の人が 2026年12月14日に教えた、文化「ばってん」の記録。「ばってんは、どんな種類の文化だ？」→「言葉・方言」　「ばってんのこと、どうやって知ったんだ？」→「学校で」　「最後にばってんにふれたのは、いつごろだ？」→「今月」"
   }
 ]
