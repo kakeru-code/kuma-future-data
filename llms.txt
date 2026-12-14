@@ -9,8 +9,13 @@
 
 - [index.json](https://kakeru-code.github.io/kuma-future-data/api/v1/index.json): このデータの説明、更新日時、件数、ファイルの一覧
 - [records.json](https://kakeru-code.github.io/kuma-future-data/api/v1/records.json): 全部の記録
+
 - [food.json](https://kakeru-code.github.io/kuma-future-data/api/v1/food.json): 食べ物の記録だけ
+- [culture.json](https://kakeru-code.github.io/kuma-future-data/api/v1/culture.json): 文化の記録だけ
+- [place.json](https://kakeru-code.github.io/kuma-future-data/api/v1/place.json): 観光・場所の記録だけ
+
 
 ## 説明
 
-- [README](https://kakeru-code.github.io/kuma-future-data/): 項目の意味、値の一覧、集め方のルール、利用条件
+- [README](https://github.com/kakeru-code/kuma-future-data#readme): 項目の意味、値の一覧、集め方のルール、利用条件
+- [トップページ](https://kakeru-code.github.io/kuma-future-data/): 話題の一覧
