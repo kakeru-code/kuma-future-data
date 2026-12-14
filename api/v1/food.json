@@ -1264,5 +1264,61 @@
     },
     "share_permission": "yes",
     "summary": "小学生・熊本市の人が 2026年12月12日に教えた、食べ物「海鮮丼」の記録。「海鮮丼、最後に食べたのはいつごろだ？」→「今週」　「どこで食べたんだ？」→「家」　「だれが用意してくれたんだ？」→「買ってきた」　「だれと食べたんだ？」→「家族」　「最後に、海鮮丼について、一言自由にメモしてくれ！」→「さっぱりしてて、醤油とよく合う！」"
+  },
+  {
+    "schema_version": 1,
+    "id": "20261214-084425-fcff",
+    "created_at": "2026-12-14T08:44:25+09:00",
+    "category": "food",
+    "category_label": "食べ物",
+    "flow_version": "food_v2",
+    "topic": {
+      "value": "クロワッサン",
+      "source": "free_text"
+    },
+    "answers": [
+      {
+        "node_id": "food_last",
+        "role": "connection",
+        "question": "クロワッサン、最後に食べたのはいつごろだ？",
+        "type": "choice",
+        "value": "this_week",
+        "label": "今週"
+      },
+      {
+        "node_id": "food_where",
+        "role": "connection",
+        "question": "どこで食べたんだ？",
+        "type": "choice",
+        "value": "store",
+        "label": "お店"
+      },
+      {
+        "node_id": "food_store",
+        "role": "connection_detail",
+        "question": "どのあたりのお店だ？",
+        "type": "choice",
+        "value": "kumamoto_city",
+        "label": "熊本市"
+      },
+      {
+        "node_id": "food_who",
+        "role": "connection_detail",
+        "question": "だれと食べたんだ？",
+        "type": "choice",
+        "value": "family",
+        "label": "家族"
+      }
+    ],
+    "feeling": null,
+    "feeling_label": null,
+    "respondent": {
+      "age_group": "elementary",
+      "age_group_label": "小学生",
+      "area": "kumamoto_city",
+      "area_label": "熊本市"
+    },
+    "share_permission": "yes",
+    "summary": "小学生・熊本市の人が 2026年12月14日に教えた、食べ物「クロワッサン」の記録。「クロワッサン、最後に食べたのはいつごろだ？」→「今週」　「どこで食べたんだ？」→「お店」　「どのあたりのお店だ？」→「熊本市」　「だれと食べたんだ？」→「家族」"
   }
 ]

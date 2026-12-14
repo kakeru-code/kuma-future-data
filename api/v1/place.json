@@ -100,5 +100,156 @@
     },
     "share_permission": "yes",
     "summary": "小学生・熊本市の人が 2026年12月12日に教えた、観光・場所「万田坑」の記録。「万田坑は、どんな場所だ？」→「観光地・名所」　「最後に万田坑に行ったのは、いつごろだ？」→「もっと前」　「だれと行ったんだ？」→「家族」　「万田坑で、何をしたんだ？」→「見学・観光」　「万田坑、好きか？」→「好き」　「いちばんいいところはどこだ？」→「落ち着く」　「万田坑は、いつ行くのがおすすめだ？」→「秋」　「万田坑、前とくらべて変わったと思うか？」→「変わらない」　「はじめて熊本に来た人に万田坑をすすめるなら、ひとことでなんて言う？」→「建物の中にある歯車とかがかっこいい」　「最後に、万田坑について、一言自由にメモしてくれ！」→「昔の雰囲気が感じられるいい場所」"
+  },
+  {
+    "schema_version": 1,
+    "id": "20261214-090115-2368",
+    "created_at": "2026-12-14T09:01:15+09:00",
+    "category": "place",
+    "category_label": "観光・場所",
+    "flow_version": "place_v1",
+    "topic": {
+      "value": "菊池渓谷",
+      "source": "free_text"
+    },
+    "answers": [
+      {
+        "node_id": "place_kind",
+        "role": "connection",
+        "question": "菊池渓谷は、どんな場所だ？",
+        "type": "choice",
+        "value": "nature",
+        "label": "公園・自然"
+      },
+      {
+        "node_id": "place_last",
+        "role": "connection",
+        "question": "最後に菊池渓谷に行ったのは、いつごろだ？",
+        "type": "choice",
+        "value": "before",
+        "label": "もっと前"
+      },
+      {
+        "node_id": "place_who",
+        "role": "connection_detail",
+        "question": "だれと行ったんだ？",
+        "type": "choice",
+        "value": "family",
+        "label": "家族"
+      },
+      {
+        "node_id": "place_do",
+        "role": "connection_detail",
+        "question": "菊池渓谷で、何をしたんだ？",
+        "type": "choice",
+        "value": "walk",
+        "label": "散歩・通りかかった"
+      },
+      {
+        "node_id": "place_comment",
+        "role": "comment",
+        "question": "最後に、菊池渓谷について、一言自由にメモしてくれ！",
+        "type": "free_text",
+        "value": "すごく自然を感じられていい場所"
+      }
+    ],
+    "feeling": null,
+    "feeling_label": null,
+    "respondent": {
+      "age_group": "elementary",
+      "age_group_label": "小学生",
+      "area": "kumamoto_city",
+      "area_label": "熊本市"
+    },
+    "share_permission": "yes",
+    "summary": "小学生・熊本市の人が 2026年12月14日に教えた、観光・場所「菊池渓谷」の記録。「菊池渓谷は、どんな場所だ？」→「公園・自然」　「最後に菊池渓谷に行ったのは、いつごろだ？」→「もっと前」　「だれと行ったんだ？」→「家族」　「菊池渓谷で、何をしたんだ？」→「散歩・通りかかった」　「最後に、菊池渓谷について、一言自由にメモしてくれ！」→「すごく自然を感じられていい場所」"
+  },
+  {
+    "schema_version": 1,
+    "id": "20261214-091643-6d4c",
+    "created_at": "2026-12-14T09:16:43+09:00",
+    "category": "place",
+    "category_label": "観光・場所",
+    "flow_version": "place_v1",
+    "topic": {
+      "value": "くまモンパーク",
+      "source": "free_text"
+    },
+    "answers": [
+      {
+        "node_id": "place_kind",
+        "role": "connection",
+        "question": "くまモンパークは、どんな場所だ？",
+        "type": "choice",
+        "value": "sightseeing",
+        "label": "観光地・名所"
+      },
+      {
+        "node_id": "place_last",
+        "role": "connection",
+        "question": "最後にくまモンパークに行ったのは、いつごろだ？",
+        "type": "choice",
+        "value": "before",
+        "label": "もっと前"
+      },
+      {
+        "node_id": "place_who",
+        "role": "connection_detail",
+        "question": "だれと行ったんだ？",
+        "type": "choice",
+        "value": "family",
+        "label": "家族"
+      },
+      {
+        "node_id": "place_do",
+        "role": "connection_detail",
+        "question": "くまモンパークで、何をしたんだ？",
+        "type": "choice",
+        "value": "play",
+        "label": "遊んだ"
+      },
+      {
+        "node_id": "place_like",
+        "role": "feeling",
+        "question": "くまモンパーク、好きか？",
+        "type": "choice",
+        "value": "normal",
+        "label": "ふつう"
+      },
+      {
+        "node_id": "place_good",
+        "role": "feeling_reason",
+        "question": "いちばんいいところはどこだ？",
+        "type": "choice",
+        "value": "lively",
+        "label": "にぎやか"
+      },
+      {
+        "node_id": "place_season",
+        "role": "deep_dive",
+        "question": "くまモンパークは、いつ行くのがおすすめだ？",
+        "type": "choice",
+        "value": "anytime",
+        "label": "いつでも"
+      },
+      {
+        "node_id": "place_change",
+        "role": "deep_dive",
+        "question": "くまモンパーク、前とくらべて変わったと思うか？",
+        "type": "choice",
+        "value": "same",
+        "label": "変わらない"
+      }
+    ],
+    "feeling": "normal",
+    "feeling_label": "ふつう",
+    "respondent": {
+      "age_group": "elementary",
+      "age_group_label": "小学生",
+      "area": "kumamoto_city",
+      "area_label": "熊本市"
+    },
+    "share_permission": "yes",
+    "summary": "小学生・熊本市の人が 2026年12月14日に教えた、観光・場所「くまモンパーク」の記録。「くまモンパークは、どんな場所だ？」→「観光地・名所」　「最後にくまモンパークに行ったのは、いつごろだ？」→「もっと前」　「だれと行ったんだ？」→「家族」　「くまモンパークで、何をしたんだ？」→「遊んだ」　「くまモンパーク、好きか？」→「ふつう」　「いちばんいいところはどこだ？」→「にぎやか」　「くまモンパークは、いつ行くのがおすすめだ？」→「いつでも」　「くまモンパーク、前とくらべて変わったと思うか？」→「変わらない」"
   }
 ]
