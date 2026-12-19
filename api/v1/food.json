@@ -1320,5 +1320,101 @@
     },
     "share_permission": "yes",
     "summary": "小学生・熊本市の人が 2026年12月14日に教えた、食べ物「クロワッサン」の記録。「クロワッサン、最後に食べたのはいつごろだ？」→「今週」　「どこで食べたんだ？」→「お店」　「どのあたりのお店だ？」→「熊本市」　「だれと食べたんだ？」→「家族」"
+  },
+  {
+    "schema_version": 1,
+    "id": "20261214-095742-3ca8",
+    "created_at": "2026-12-14T09:57:42+09:00",
+    "category": "food",
+    "category_label": "食べ物",
+    "flow_version": "food_v2",
+    "topic": {
+      "value": "メロンパン",
+      "source": "free_text"
+    },
+    "answers": [
+      {
+        "node_id": "food_last",
+        "role": "connection",
+        "question": "メロンパン、最後に食べたのはいつごろだ？",
+        "type": "choice",
+        "value": "this_week",
+        "label": "今週"
+      },
+      {
+        "node_id": "food_where",
+        "role": "connection",
+        "question": "どこで食べたんだ？",
+        "type": "choice",
+        "value": "home",
+        "label": "家"
+      },
+      {
+        "node_id": "food_home",
+        "role": "connection_detail",
+        "question": "だれが用意してくれたんだ？",
+        "type": "choice",
+        "value": "bought",
+        "label": "買ってきた"
+      },
+      {
+        "node_id": "food_who",
+        "role": "connection_detail",
+        "question": "だれと食べたんだ？",
+        "type": "choice",
+        "value": "alone",
+        "label": "一人"
+      },
+      {
+        "node_id": "food_like",
+        "role": "feeling",
+        "question": "メロンパン、好きか？",
+        "type": "choice",
+        "value": "love",
+        "label": "大好き"
+      },
+      {
+        "node_id": "food_good",
+        "role": "feeling_reason",
+        "question": "いちばんいいところはどこだ？",
+        "type": "choice",
+        "value": "texture",
+        "label": "食感"
+      },
+      {
+        "node_id": "food_taste",
+        "role": "deep_dive",
+        "question": "どんな味だ？",
+        "type": "choice",
+        "value": "sweet",
+        "label": "あまい"
+      },
+      {
+        "node_id": "food_color",
+        "role": "deep_dive",
+        "question": "何色っぽい食べ物だ？",
+        "type": "choice",
+        "value": "white",
+        "label": "白"
+      },
+      {
+        "node_id": "food_often",
+        "role": "deep_dive",
+        "question": "いつ食べることが多いんだ？",
+        "type": "choice",
+        "value": "usual",
+        "label": "ふだん"
+      }
+    ],
+    "feeling": "love",
+    "feeling_label": "大好き",
+    "respondent": {
+      "age_group": "elementary",
+      "age_group_label": "小学生",
+      "area": "kumamoto_city",
+      "area_label": "熊本市"
+    },
+    "share_permission": "yes",
+    "summary": "小学生・熊本市の人が 2026年12月14日に教えた、食べ物「メロンパン」の記録。「メロンパン、最後に食べたのはいつごろだ？」→「今週」　「どこで食べたんだ？」→「家」　「だれが用意してくれたんだ？」→「買ってきた」　「だれと食べたんだ？」→「一人」　「メロンパン、好きか？」→「大好き」　「いちばんいいところはどこだ？」→「食感」　「どんな味だ？」→「あまい」　「何色っぽい食べ物だ？」→「白」　「いつ食べることが多いんだ？」→「ふだん」"
   }
 ]
